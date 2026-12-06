@@ -1,0 +1,18 @@
+@am_eghegnadzor|39.5|45.1|am|Եղեգնաձոր
+B&B Yura|mh|||Spandaryan 45|||23j|1ro|o
+B&b Lusya|mh|||Խաչատրյան փողոց 28|||23q|1ri|o
+Gohar Guest House|mh|||Սպանդարյան փողոց 44|||22r|1rr|o
+Green Stone B&B|mh|||Gladzoryan St. 5|3601||228|1v0|o
+Guesthouse Nataly|mh||||||225|1qs|o
+Hotel Gladzor|h||||||20h|1s8|o
+Karine B&B|mh|||Սպանդարյան փողոց 66|||23f|1rr|o
+Lilith b&b|mh||||||232|1uc|o
+Ruzan b&b|mh||||||236|1r9|o
+Shushan B&B|mh|||Andranik Street 8|||1zd|1t3|o
+Under The Walnut Tree|mh||||||22z|1sp|o
+Yegegnadzor b&b network|mh||||||23r|1r9|o
+Yeghegn Hotel|ah||||||1zy|1t7|o
+Գնիշիկ Հյուրատուն|mh|||Արարատյան 4|||17k|1j6|o
+Հայի Տուն|ah|||Kamo 2 2|3601||22f|1tl|o
+Հին Կամուրջ հյուրատուն|mh|||Լևոնյան 16|||230|1sk|o
+Hôtel (nom non renseigné)|h||||||20h|1s2|mo

@@ -1,0 +1,19 @@
+@am_kapan|39.0|46.0|am|Կապան
+Grand House|h||21|Շինարարների փողոց 6|3306||1ks|325|o
+ARK Dacha|mh||||||21b|2um|o
+Alex B&B|mh||||||1ly|2xo|o
+Darist|h||||||1lv|34c|o
+Dian Hotel|h||||||1jp|3ah|o
+Hotel Lernagorts|h||||||1lj|34z|o
+Imperial hotel|h||||||1ln|2zf|o
+Jan Hotel|ap||||||15i|193|o
+Mount Khustup B&B|mh||||||1fd|2wn|o
+Oasis Hotel|h|||Գործարանային փողոց 3|||1js|3ay|o
+Three Ways Hotel|h|||Թումանյան փողոց 18/7|||1lg|32k|o
+Ոսկե Կապան|h||||||1lh|33d|o
+Hôtel (nom non renseigné)|h||||||1xu|34q|mo
+Hôtel (nom non renseigné)|h||||||1yu|319|mo
+Hôtel (nom non renseigné)|h||||||215|2yr|mo
+Hôtel (nom non renseigné)|h||||||1qb|2d4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2ep|2wr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1rk|2kl|mo

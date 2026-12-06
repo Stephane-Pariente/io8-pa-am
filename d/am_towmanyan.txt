@@ -1,0 +1,12 @@
+@am_towmanyan|40.8|44.5|am|Թումանյան
+Tumanyan Bathhouse Hostel|ah||6|Kentronakan Street 4|1712||1k6|15x|o
+Guest House Artemi|mh||3|2nd street 5|1712||1ju|15k|o
+Agha-Bek B&B|mh||||||199|14w|o
+Tsater Guesthouse|mh||||||1br|zz|o
+Թուֆենկյան Ավան Ձորագետ Հյուրանոց|h||||||18f|11d|o
+Rustic Cottage with Garden|ap||3|3-րդ փողոց 7/1|||1kg|14y|mo
+Old School Apartment by Abastan Coworking|ap||2||||1kq|15d|mo
+Chalet (nom non renseigné)|ch||||||1l5|1j5|mo
+Hôtel (nom non renseigné)|h||||||1ae|11x|mo
+Retro Apartment with Debed View|ap|||2-րդ փողոց 6|||1k3|15f|mo
+Retro Studio on Town Square|ap|||2-րդ փողոց 6|1712||1k2|15e|mo

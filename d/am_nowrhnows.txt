@@ -1,0 +1,4 @@
+@am_nowrhnows|40.2|44.4|am|Նուռնուս
+"Arzni Resort"|h||||||vt|1fe|o
+Hôtel (nom non renseigné)|h||||||1b5|1xn|mo
+Torosyan's Resort|ch||||||12y|1ix|mo

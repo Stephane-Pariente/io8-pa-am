@@ -1,0 +1,6 @@
+@am_gyumri|40.6|43.7|am|Gyumri
+1 Hostel|ah||||||1g0|149|o
+Doctor's House|mh||||||1gn|147|o
+Gyumri Hyuratun 14|h||||||1gf|14c|o
+Loft Hostel|ah|||Gorkiy 50/4|3104||1fy|14s|o
+S-Nova Guest House|h||||||1gg|14q|o

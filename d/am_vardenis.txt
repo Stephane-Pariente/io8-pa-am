@@ -1,0 +1,9 @@
+@am_vardenis|40.0|45.3|am|Վարդենիս
+Artem & Naira Barseghyan Guest House|mh|||Andranik street 34|1601||1e4|3d9|o
+Golden Hotel|h|||Romani|1601||1f9|3bn|o
+Guesthouse Razmik Gayane|mh|||charenc|||1gi|3dp|o
+Hostel sevan|ah||||||2wk|1se|o
+Hôtel (nom non renseigné)|h||||||1ff|3aq|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ed|25k|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1dv|3d3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||zq|13j|mo

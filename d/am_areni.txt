@@ -1,0 +1,10 @@
+@am_areni|39.6|45.0|am|Արենի
+LiViTi|mh||4||||x4|1ep|o
+"Edem" Hotel|h||||||10o|1kl|o
+Anna guest house|mh|||28-րդ փողոց 18|3604||105|1ga|o
+Areni Hotel B&B|mh||||||xp|1er|o
+Areni Logde|mh|||8|3604||zv|1gc|o
+Areni Wine Art Homestay|mh|||2-րդ փողոց 20|||ww|1f6|o
+Arsen`s House Areni|mh|||16-րդ փողոց 12|3604||z0|1f4|o
+Park-Hotel Khoren's Lake|h||||||10m|1ni|o
+Siran Guest House|mh|||28-րդ փողոց 7|||102|1gb|o

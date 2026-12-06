@@ -1,0 +1,6 @@
+@am_taperakan|39.8|44.4|am|Տափերական
+Appartement touristique (nom non renseigné)|ap||||||1c8|125|mo
+Hôtel (nom non renseigné)|h||||||1ag|uc|mo
+Motel (nom non renseigné)|mo||||||18p|10m|mo
+Motel (nom non renseigné)|mo||||||163|13l|mo
+Motel (nom non renseigné)|mo|||Երևան-Մեղրի ավտոմայրուղի 2|||wn|1h7|mo

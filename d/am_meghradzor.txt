@@ -1,0 +1,7 @@
+@am_meghradzor|40.4|44.2|am|Մեղրաձոր
+Հյուրատուն Մեղրաձոր|mh||2|1ая закрытая улица 9|1139||1l9|3hl|o
+Ani Resort|h||||||1p0|2qt|o
+Anush|mh|||33|||1t8|26f|o
+Hankavan Guesthouse|mh||||||1th|272|o
+Հեքիաթ|mh||||||1i3|367|o
+Քասախի ամրոց|h||||||1hs|15b|o

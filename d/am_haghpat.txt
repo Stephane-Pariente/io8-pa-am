@@ -1,0 +1,12 @@
+@am_haghpat|40.9|44.5|am|Հաղպատ
+Հաղպատ|h||7||||1hp|1mk|o
+B&B Edem|mh||||||1i3|1m3|o
+Colibri|h||||||1hz|1ls|o
+Dream Hotel|h||||||1gg|1ll|o
+Gala House|mh||||||1f0|1hp|o
+Gayane Hotel|h||||||1ha|1l4|o
+Guesthouse Mary|mh||||||1iu|1mj|o
+Qefelyan Hotel|h||||||1hi|1kv|o
+Chalet (nom non renseigné)|ch||||||17i|1hk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ht|1lv|mo
+Motel (nom non renseigné)|mo||||||1n6|1sk|mo

@@ -1,0 +1,40 @@
+@am_goris|39.3|46.2|am|Գորիս
+Միրհավ հյուրանոց|h||40|Մաշտոցի փողոց 100|3201||1nk|12p|o
+Diana|h||37||||1pp|12y|o
+Yeghevnut|h|2|34|Երևանյան խճուղի 7|||1py|xd|o
+HarMar Hotel|h||16|Tigran Mets 24|3203||1ng|11y|o
+Goris Downtown Hostel|ah||5|Օրբելյանների փողոց 4|3202||1l8|14r|o
+Hostel Lovely Goris|ah||4|Movses Khorenatsi street 55|||1l3|12v|o
+Andranik B&B|ah|||Օրբելյանների փողոց 23|||1lp|14b|o
+Aregak B&B|mh||||||1m9|142|o
+Asour|h||||||1o5|122|o
+Avagyan's hotel restaurant|h|||Երևանյան խճուղի 25|3202||1k4|10k|o
+Black and Gold|mo||||||1q0|y1|o
+Christy|h||||||1lk|13x|o
+Diana|h|||Արցախյան խճուղի 30|3202||1qn|zm|o
+Hayi Tun|mh||||||1o7|zd|o
+Hotel Lara|h||||||1iu|145|o
+Khachik's B&B|mh|||Դավիթ Բեկ փողոց 13|3201||1mk|128|o
+Kyores|h|||Գարեգին Նժդեհ փողոց 22/1|3203||1mr|143|o
+Lyova Mejlumyan B&B|mh||||||1ln|14u|o
+Lyova&Sons B&B|mh||||||1lr|14n|o
+Lyusi Hostel|ah||||||1k3|13m|o
+Mira|h|||Անկախության փողոց 24/3|3201||1lw|13c|o
+Mtnadzor|h|||Մաշտոցի փողոց 86|||1n5|12w|o
+NNN Guesthouse|h||||||1ip|13z|o
+NNN Noy Guesthouse|mh||||||1is|13x|o
+NarVar|h||||||1lb|14g|o
+Red roof house hotel|h||||||1ox|11j|o
+Royal|h|||Գուսան Աշոտի փողոց 28/1|3201||1l8|13g|o
+Saryan Guesthouse|ah||||||1p4|13j|o
+Syunik|h|||Արցախյան խճուղի 1|||1px|10r|o
+Van|h|||Արցախյան խճուղի 42|||1qv|za|o
+Verishen Guesthouse B&B|mh||||||1rk|wu|o
+Vivas|h|||Սյունիք փողոց 65|||1m8|12j|o
+Zanger|h|||Բակունց փողոց 13|3203||1nb|13g|o
+Zangezur|h|||Անկախության փողոց 4|||1lf|13o|o
+Գորիս|h|||Մովսես խորենացի փողոց 53|3201||1kz|12u|o
+Երազանք|h||||||1eq|18q|o
+Մինա հյուրանոց|h||||||1pp|10w|o
+Նոյ|h||||||1qt|z7|o
+Hôtel (nom non renseigné)|h||||||1ku|14k|mo

@@ -1,0 +1,6 @@
+@am_goght|40.0|44.6|am|Գողթ
+Bed & Breakfast / Camping 3 gs|mh||4|3-րդ փակուղի 4|2218||129|1d8|o
+Holiday partez|h||||||141|1fu|o
+Motel Sevaberd|mo||||||24c|1kz|o
+Chalet (nom non renseigné)|ch||||||24d|1jy|mo
+Wild Rest|ch||||||23o|1hd|mo

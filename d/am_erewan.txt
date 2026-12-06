@@ -1,0 +1,487 @@
+@am_erewan|39.9|44.3|am|Երևան
+Անի Պլազա|h|4|260|Սայաթ-Նովայի պողոտա 19|0001||26q|1p0|o
+Ibis Yerevan Center|h|3|255|Հյուսիսային պողոտա 5/1|0001||265|1nt|o
+Անի Գրանդ Հոտել|h|4|224||||258|1oi|o
+DoubleTree by Hilton Yerevan City Centre|h|4|176||0015||23l|1lw|o
+Radisson Blu|h||142||||2aj|1ot|o
+Բեսթ Վեսթեռն Կոնգրես հյուրանոց|h|4|126|Իտալիայի փողոց 1|0010||24i|1m0|o
+"Նաիրի"|h|4|120|Արմենակ Արմենակյան փողոց 121/7|0047||27x|1t5|o
+The Alexander|h|5|114|Աբովյան փողոց 3/4|0001||260|1nr|o
+Օպերա Սուիթ հյուրանոց|h|4|106|Ռաֆայել Լեմկինի փողոց 3|0019||28d|1n0|o
+Նացիոնալ|h|4|75|Պապ Թագավորի փողոց 4/3|0010||25l|1mg|o
+Փարիզ|h|4|65|Պապ Թագավորի փողոց 4/6|0010||25q|1mh|o
+"Regineh" Hotel|h||60||||272|1sp|o
+Իսրայել Օրի|h||50|Պռոշյան փողոց 42|0010||27x|1kr|o
+Սոչի Պալաս|h||50||||28l|2am|o
+Եվրոպա|h|3|47|Հանրապետության փողոց 38|0010||24q|1ns|o
+Golden Palace Boutique Hotel|h|5|36|Հյուսիսային պողոտա 11|0010||25x|1nn|o
+«նարե» Հյուրանոց|h||30||||254|1u8|o
+Arm|ah||27|Մեսրոպ Մաշտոցի պողոտա 29 (10/1)|0002||270|1mr|o
+Ցենտրալ հյուրանոց|h||26|Զաքյան փողոց 7/1|0010||255|1lx|o
+Ֆորում|h|4|25||||26f|1j6|o
+Orbeli hotel|h||24|Մարշալ Բաղրամյան պողոտա 65/2|0033||29q|1ik|o
+Ինգա հոթել Երևան|h||19|Լենինգրադյան փողոց 27|0099||28u|1bg|o
+Լաթար|h|5|19||||2g3|13c|o
+Բելաջիո հյուրանոց|h|5|14||||296|1sn|o
+Aspar Boutique Hotel|h||13|Սայաթ-Նովայի պողոտա 38|0002||255|1qr|o
+"Ossanna" Hotel|h|3|10||||2fa|1kx|o
+"West Yerevan" Guesthouse|mh||10|Սպորտի փողոց 23|0031||29m|18r|o
+D&d|h||10|Բագրատունյաց պողոտա 2/22|||1z0|1cr|o
+Imperia|h||10|Սևանի փողոց 67/3|||1z6|1lg|o
+Mandarin|h||10||||25q|1p3|o
+Urartu|ah||10|Ադմիրալ Իսակովի պողոտա 26|||1ze|16q|o
+Villa Rosa|h||9|Ջեյմս Բրայսի փողոց 13|0019||297|1j6|o
+"JR's House" Hostel|ah||8|Ջեյմս Բրայսի փողոց 4/1|0019||29b|1iz|o
+"Մաշտոց"|h||8||||26t|1n0|o
+Arami|h||8||||276|1l9|o
+GH Family Hotel|ap||8|Շրջանային փողոց 50/1|0068||23e|1a3|o
+Ամիրա պալաս|h||7||||2cd|1z1|o
+"FindArmenia"|ah||6|Բայրոնի փողոց 10|0009||27o|1ol|o
+Bunker Downtown Yerevan|ah||5|Մեսրոպ Մաշտոցի պողոտա 4-1/1|0015||24t|1ke|o
+Classic Hostel Yerevan|ah||5|Կիևյան փողոց 2-րդ նրբանցք 20|0028||29s|1gr|o
+Kentron Hostel and Tours|ah||5|Կորի փողոց 18|0070||23e|1nw|o
+Mini Hotel Victoria|h||5|Տիգրան Մեծի պողոտա 27Ա|||22y|1nf|o
+"Eforea" Motel|mo||4||||22y|1lw|o
+Armenia De Luxe|h|3|4|Սեբաստիայի փողոց 155|0068||21f|19q|o
+House 56|mh||3||||25v|1k9|o
+Nuri|ah||3|Հակոբ Պարոնյան փողոց 6|0015||25f|1k9|o
+Sweet Home apartments|h||2|Եզնիկ Կողբացու փողոց 16|0010||25v|1ma|o
+"333" Հյուրանոց|h||||||1s0|1ut|o
+"Areg"|h||||||203|1m3|o
+"Avant-Garde" Hotel|h|||Հրաչյա Աճառյան փողոց 39/8|0040||2gl|20g|o
+"Bastille" Hotel|h||||||2es|1lj|o
+"Bergamo" Hotel|h||||||230|1lu|o
+"Cascade" Hostel|ah||||||290|1mz|o
+"Classy&Cozy" Hostel|ah||||||26y|1ko|o
+"Comfort House" Hotel|h|||Մխիթար Հերացի փողոց 16/4|0025||28h|1rr|o
+"Granada"|h||||||2cw|1q0|o
+"Hotel Park"|h|||Մյասնիկյանի պողոտա 59|0025||2cm|1za|o
+"Hrashq" Motel|mo||||||25i|1um|o
+"IBIZA" Hotel Sauna|h||||||29z|1wi|o
+"Infinity Hostel & Tour"|ah|||Տիգրան Մեծի պողոտա 6|0010||24h|1nc|o
+"Luxury Hotel"|h||||||2hc|26c|o
+"Miami International Suite"|h|||Բագրատունյաց պողոտա 3|0039||1yy|1dd|o
+"Nors" Guest House|mh||||||25j|12s|o
+"Orange" Hotel|h||||||26l|1ga|o
+"Pharaon Complex"|h|4|||||2qa|298|o
+"Royal Classic House"|h||||||24z|1nx|o
+"SEM" Hotel|h|||Արշակունյաց պողոտա 3/2|||22v|1lw|o
+"Sil Plaza" Hotel|h|||Նար-Դոսի փողոց 2|0018||21u|1md|o
+"Vagary" Hostel|ah|||Մովսես Խորենացու փողոց 30/72|0018||230|1n6|o
+"Vaspurakan"|h||||||280|2d4|o
+"Zebra"|ah||||||29z|1j9|o
+"Աստորիա Հոթել" ՓԲԸ|h||||||21w|1n4|o
+"Հռոմ" Հյուրանոց|h|||Ռուբինյանց փողոց նրբ 29/14|0035||2e7|1xw|o
+"Միրաժ" հյուրանոց|h||||||2du|20w|o
+"Վարդերի վիլլա" հյուրանոց|h|||Արմենակ Արմենակյան|0047||27p|1t2|o
+14th floor|h|||Պապ Թագավորի փողոց 4/6|0010||25u|1mh|o
+4Guest Hotel|h|||Հայկ Հովսեփյան փողոց 31|0046||1wu|1ed|o
+5x5|ah|||Լենինգրադյան փողոց 23/11|||28l|1au|o
+AM Hotel|h|||Նորագավիթ 1-ին փողոց 1/11|||1ry|1f3|o
+Alba Hotel Yerevan|h||||||28l|1kx|o
+Albert House|mh|||Զավարյան փողոց 12/1|||21z|1ng|o
+Alex Hotel|mo|||Ադմիրալ Իսակովի պողոտա 13/3|0082||23g|1i4|o
+Alina Hostel|ah||||||270|1n9|o
+Andor|h|||Այգեձորի փողոց 34/1|||291|1js|o
+Andrievskie family house|mh||||||2jd|1tx|o
+Anga|h||||||22r|1nw|o
+Angel hostel|h||||||2hp|1ev|o
+Ani Central Inn|h|||Տիգրան Մեծի պողոտա 20/2|0018||22q|1n7|o
+Apart Hotel Alex|h||||||253|1qh|o
+Apex Rest House|h||||||1hx|1ic|o
+Apollon|h||||||1yd|1kp|o
+Apri Hostel|ah||||||289|1n4|o
+Apricot Hotel Erevan|h||||||25q|1jh|o
+ArMa|h||||||26x|1sa|o
+Ara&Gaya|mh||||||253|1l6|o
+Aram guest house|mh||||||29u|1gq|o
+Arba|h|||Սևանի փողոց 114/1|||1ye|1kx|o
+Areg|h|||Բուռնազյան փողոց 80|||1yg|1nh|o
+Aresh|h|||Ազատամարտիկների պողոտա 2-րդ նրբանցք 17|||1u8|1q6|o
+Areva Hostel|ah||||||25y|1ob|o
+Arevik|h||||||2at|1ph|o
+Armenia|ah||||||2d9|23c|o
+Art Guest House|mh|||Անտառային փողոց 36|||291|1oi|o
+Art Guesthouse|mh|||45/6|||2i0|1k7|o
+Art Hotel|mh||||||22r|1q3|o
+Avenue 23 Boutique Hotel|h|||Sayat-Nova Avenue 23|||26j|1p8|o
+Avenue 30|h|||Մեսրոպ Մաշտոցի պողոտա 30/1|||26k|1mn|o
+Bella|h||||||233|1o7|o
+Benefice Mini-Hotel|h||||||1yn|1p6|o
+Best Hotel Erevan|h||||||29s|1vb|o
+Best View Hotel|h|||247/10|||27r|1sz|o
+Blanco Guest House|mh|||Պուշկինի փողոց 40|||26j|1n6|o
+Bonjour guest house|h||||||21m|1pc|o
+Bonvenon Capsule Hostel|ah||||||278|1ol|o
+Boulevard|h|||Փավստոս Բուզանդի փողոց 37|||262|1md|o
+Bourbon|h||||||27c|1lo|o
+Bridge house Yerevan Armenia|ah|||Խանջյան փողոց 41|||25l|1py|o
+California Boutique hotel|h||||||25n|1mv|o
+Canyon Hills Hotel|h|||Norki Ayginer 237/4|||271|1sl|o
+Capsula hotel|ah||||||286|1mg|o
+Cartez|h||||||254|1m8|o
+Cascade|h|||Զարոբյան փողոց 10/10|||28s|1ni|o
+Cascade Hostel and Tours|ah|||Մարշալ Բաղրամյան պողոտա 2|0009||287|1nk|o
+Cherry|h||||||28v|1bv|o
+Comfort|h||||||234|1n5|o
+DDD hotel|h||||||2cn|1o1|o
+Daniel|h|||Մովսես Խորենացու փողոց 4/3|||25c|1la|o
+Dave|h||||||28s|1kn|o
+Days Inn|h||||||1xl|1ow|o
+Diamond House|h|||Արամի փողոց 86|0002||270|1lm|o
+Diana Hakobyan’s B&B|mh|||Տպագրիչների փողոց 5|||25h|1ov|o
+Domino-Yerevan|ah|||Հակոբ Պարոնյան փողոց|||25g|1kg|o
+Dorm|ah||||||2di|1p9|o
+DownTown Hostel|ah||||||26m|1pg|o
+Dubai|mo||||||2jk|1ma|o
+Duck Hostel & Space|ah|||Մեսրոպ Մաշտոցի պողոտա 7|||25y|1lh|o
+Elysium Gallery Hotel|h|||Եզնիկ Կողբացու փողոց 75/5|0002||26u|1n6|o
+Erebuni Plaza|h|3|||||1vi|1sr|o
+Felinger Hotel Yerevan|h|||Աբովյան փողոց 43|0002||28p|1qv|o
+Freedom Armenia Hostel|ah||||||27q|1nc|o
+Friendly|h||||||22y|1o4|o
+Galaxy|h||||||2hl|24n|o
+Galaxy Global Hotel|h||||||2c2|1sg|o
+Giogia|h||||||2ii|15w|o
+Gold Hotel|h|||Գրիբոյեդով փողոց 23/1|||2f3|1nm|o
+Gor’s home|ah||||||1zx|1pp|o
+Grammy Hostel|ah|||Աղայան փողոց 15|0009||27b|1ot|o
+Grand Hotel Yerevan Royal Tulip|h|4||Աբովյան փողոց 14|0001||265|1o3|o
+Green Hostel|ah||||||29k|1gn|o
+Guest house Lilia|mh|||Գրիգոր և Սարգիս Գուրզադյանների փողոց 88|||1yl|1n7|o
+Guesthouse Anni|ah||||||2b3|1ib|o
+Hayasa Hotel|h||||0002||25r|1k8|o
+Hayq Boutique Hotel|h|||Movses Khorenatsi street 1st lane 96/12|||22l|1mv|o
+Highland hostel|ah|||Mesrop Mashtots Avenue 18|||25t|1lk|o
+Holiday Inn Yerevan|h||||||25g|1mn|o
+Home|ah||||||26g|1lf|o
+Hostel at Tumanyan 38|ah|||Թումանյան փողոց 38|||27g|1n3|o
+Hotel Nova|h|||Nalbandyan street 25Ա|||26h|1oz|o
+Hotel Organic House|ah|||Մյասնիկյանի պողոտա 40/1|||2ch|1zz|o
+Hotel Panossian|h||||||24i|1uf|o
+Hotelise "Vista"|ap|||Վահագն Դավթյանի փողոց 1/4|||2aa|1na|o
+Imperial Palace Hotel|h|||Կորյունի փողոց 23|||28l|1p6|o
+Ivy|h|||Վանի 1915 թվականի հերոսամարտի փողոց 31|0025||25s|1s4|o
+Juliet|h||||||2ca|1oe|o
+Kantar|ah|||Դեղատան փողոց 10|0010||24c|1mk|o
+Kataryn|ah||||||25q|1o0|o
+Kond Apart House|mh|||Ռուստավելի փողոց 45|||26y|1ki|o
+Konyak Hotel|h|||Ռոստոմի փողոց 24|||228|1oi|o
+Lighthouse Hostel|mh||||||24j|1mf|o
+Liko|ah||||||2f5|1p9|o
+Loft Host|ah|||Տերյան փողոց 1/1|0010||267|1mz|o
+METROMIR hotel|h|||Մանանդյան փողոց 27/2|||1xa|1ek|o
+MG Hotel|h|||Վարդանանց փողոց 101|0070||22r|1pq|o
+Magnolia|ah|||Մեսրոպ Մաշտոցի պողոտա 37|0002||27l|1n3|o
+Maison hotel|h|||Աղյուսագործների փողոց 51|||21q|1p7|o
+Manand|h||||||25o|1jl|o
+Margaryan|mh|||Հրաչյա Ներսիսյան փողոց 10/2|0014||2cs|1rx|o
+Maria|ah||||||25m|1la|o
+Maryann|mh||||||29w|1va|o
+Median|h||||||26r|1n4|o
+Metro Hostel (Backside of the building)|ah||||||27z|1q0|o
+Mina Passionis|h||||||295|1k7|o
+Minotel Barsam Suites|h|||Մհեր Մկրտչյան փողոց 8|0010||24c|1mw|o
+Mist|h||||||247|1mm|o
+Multi Grand Hotel|h|4||Երևան-Աբովյան մայրուղի 5|||2qm|29x|o
+My Friendly Mini Hotel|h||||||25m|1m8|o
+My Hotel Yerevan|h|||Նալբանդյան փողոց 47/1|0025||278|1qe|o
+MyHome|h||||||211|1a1|o
+N1|h||||||20a|1kj|o
+Naberezhni|h|||Հրազդանի կիրճ փողոց 77/1|||28g|1h8|o
+Nacho Hotel Yerevan|h|||Երվանդ Քոչարի փողոց 12|||23f|1os|o
+Nava|h||||||1ys|1nf|o
+New Regence Hotel|h||||||2c3|1se|o
+New York Hotel|h||||||2bt|24d|o
+Nice Hotel|h|||Սևանի փողոց 5/1|||1zy|1ll|o
+No Problem|h||||||20d|1m4|o
+NoVA|ah||||||2e8|20n|o
+NordWest|h|||Քեռու փողոց փակուղի 79/6|||2c2|1g8|o
+Nork Residence|h|||Մոլդովական փողոց 56/1|0062||2a6|23f|o
+North Avenue|h|4||Հյուսիսային պողոտա 10/1|0010||262|1no|o
+Ofuro|h||||||26p|1ms|o
+Old Armenia|h|||Գրիգոր Չուբարյան փողոց 1|||251|1ql|o
+Old Butania|ah|||Բելինսկու փողոց 39/1|||1yj|1ot|o
+Old Kayaran|h||||||1z3|1ma|o
+Old Yerevan|h|||Լեոյի փողոց 74|||25p|1k0|o
+Opera Avenue|h||||||276|1nb|o
+Orion|ah||||||265|1l6|o
+Palazzo|h|||Թբիլիսյան խճուղի 10/1|||2fi|1sd|o
+Pallada Hotel|h|||Հանրապետության փողոց 49|||24u|1nu|o
+Paloma|h||||||2bf|1rz|o
+Park Avenue|mo||||||27q|22n|o
+Partez|h||||||21n|1ng|o
+Penthouse Hostel|ah|||Կորյունի փողոց 5|0025||27m|1ql|o
+Plaza Viktoria Yerevan|h||||||21v|1mi|o
+Popock Baghramyan|h||||||29j|1iv|o
+Premium hotel|h|||Սայաթ-Նովայի պողոտա 33|||25z|1px|o
+President|h|||Ձորափի փողոց 72|0015||278|1k0|o
+Princ Plaza|h||||||2em|1fc|o
+Rafael Hostel|ah|||Տերյան փողոց 3|0010||269|1n4|o
+Raven|ah|||Լենինգրադյան փողոց 6|0038||288|1d8|o
+Red Castle|mh|||Ազատամարտիկների պողոտա 37/1|0008||1wu|1q0|o
+Red Hotel|h||||||23m|1rb|o
+Red bridge Hotel|h|||Ոսկերիչների փողոց 8|||23m|1jj|o
+Regard Hotel|h||||||22t|1o1|o
+Reset Lounge 84|h|2||Միքայել Չայլախյան փողոց 39Ա|0025||26q|1rf|o
+River house boutique hotel|h||||||231|1n0|o
+Riverside Guest House|h|||Տիգրան Մեծի պողոտա 3-րդ նրբանցք 44|0018||22h|1mr|o
+Rooftop Apart Hotel|h||||||26v|1l6|o
+Rooms Apart Hotel by RED|h|||Հանրապետության փողոց 61|||255|1od|o
+SD Hotel|h|||Սասունցի Դավիթ փողոց 7|0008||1yv|1nb|o
+SV Hotel|h|||Մանանդյան փողոց 29|||1xa|1ec|o
+Sakharov|ah|||Հանրապետության փողոցի 2-րդ նրբանցք 4|0001||25i|1ox|o
+Santorini|ah|||Չերնեշեվսկու փողոց 30/1|||1yh|1ox|o
+Saralanj Srah|mh|||Նոր խճուղի 213/9|0025||25d|1rv|o
+Skyline|h|||Պապ Թագավորի փողոց 8|||25q|1m8|o
+Sleep Studio Hostel|ah||||||233|1oj|o
+Sofia Hotel|h||||||21s|1o4|o
+Sofia Suite Hotel|h||||||224|1pd|o
+Sphera by Stellar|h|||Արցախի պողոտա 7|||1y0|1mg|o
+Star|ah||||||27d|1m6|o
+Station Hostel|ah|||Սասունցի Դավիթ փողոց 1|||1yh|1lt|o
+Sugo Hostel|ah|||Սասունցի Դավիթ փողոց 30|0008||1yr|1nu|o
+Sun City Hostel|ah|||Տիգրան Մեծի պողոտա 10|0010||24l|1nc|o
+Sunny Holidays Hostel|ah||||||26v|1kg|o
+The Arte Hotel|h|||Ագաթանգեղոսի փողոց 1|||23h|1m7|o
+The Phoenix|h||||||271|1m6|o
+The Yard|h||||||27r|1me|o
+Tigran Mets Hotel|h|||Տիգրան Մեծի պողոտա 9|||24c|1nh|o
+U Ashota|mh||||||2dc|1oo|o
+V.MOD Hotel|h|||Բուդապեշտի փողոց 63/1|0082||23u|1gr|o
+Vaam Hostel|ah||||||25j|1rh|o
+Valem Plaza|h||||||28v|1bn|o
+Venice|mh|||Մովսես Խորենացու փողոց 217/19|||1z2|1pf|o
+Versal-Europe|h||||||28u|1bk|o
+Vertoni|h|||Վարշավյան փողոց 36/1|0037||2bf|1qi|o
+Viaggio|h|||Ռոստովյան փողոց 15/7|||1xn|1of|o
+Victoria|mo|||Մոլդովական փողոց 37/3|||2c2|24n|o
+Villa Ayghedzor|mh||||||28v|1jr|o
+Vincent Hostel by Hotelier|ah|||Մարշալ Բաղրամյան պողոտա 61|0033||29p|1in|o
+Welcome Inn|h|||Գրիգոր Հասրաթյանի փողոց 15/1|||29z|195|o
+Welcome friend hostel|ah||||||26s|1n5|o
+White|mo|||Մոլդովական փողոց 37/6|||2bv|24o|o
+Woolway Guesthouse|h|||Կենտրոնական 3-րդ փողոց 9|||1yy|122|o
+Yellow Fox|ah|||Սարյանի փողոց 21/4|||275|1lm|o
+Yerevan Boutique Hotel|h|3||Գրիգոր Չուբարյան փողոց 2/2|0070||258|1qj|o
+Yerevan Gold|ah||||||271|1nb|o
+Yerevan Gold Hostel & Tours 2|ah|||Հակոբ Պարոնյան փողոց 16|0015||25p|1jw|o
+Yerivan|h||||||26y|1n3|o
+Yoga home hostel|ah|||Գևորգ Ջահուկյան փողոց 163/2|||26x|1rm|o
+Youth Hostel|ah|||Ավետիք Իսահակյան փողոց 8|0025||275|1qc|o
+Zara|ah||||||28c|192|o
+[Á] Hotel Yerevan|h||||||268|1n4|o
+comfort apart hotel|h|||Քրիստափորի փողոց|||21o|1po|o
+room in the centre|mh||||||28u|1jj|o
+«էրզրում»|h|||Թբիլիսյան խճուղի 27/7|0091||2jw|1vr|o
+«մեսսիեր 53 Երեվան Հյուրանոց»|h|4||Վարդանանց փողոց 15/4|0010||24f|1pg|o
+«պանորամա Երեվան Ռեզորթ» Հյուրանոց|h||||||24h|1t3|o
+Дои ереван|mh||||||25n|1ly|o
+Золотой орёл|mh|||Սոսեի փողոց 24/2|||29q|1k8|o
+Хостел Shekinah и туры|ah|||Տիգրան Մեծի պողոտա 58/2|0013||1zs|1m9|o
+Ալեպպո|h|||Սեբաստիայի փողոց 10/3|0065||27s|18u|o
+Այվորի Հաուս|h|||Ավետիք Իսահակյան փողոց 38/2|0009||28k|1o6|o
+Առեշ|h||||||1u8|1q9|o
+Առինջ|h||||||2hx|24m|o
+Ավենյու հոսթել|ah|||Տերյան փողոց 8/13|0001||264|1n7|o
+Ավիատրանս|h|3|||||25t|1ns|o
+Արարատ|h|4||Գրիգոր Լուսավորչի փողոց 7|0015||23x|1la|o
+Արմենի|h|||Պապ Թագավորի փողոց 12/6|0002||262|1m0|o
+Արվան1|mh|||Գևորգ Ջահուկյան փողոց 225|0025||25e|1rt|o
+Արվան3|mh|||Գևորգ Ջահուկյան փողոց 77,2|0025||27t|1r3|o
+Արցախ հյուրանոց|h|||Սևանի փողոց 116|0026||1xy|1kk|o
+Աֆինա|h||||||2fj|1sd|o
+Բալի Հյուրանոց|h||||||2rm|2bh|o
+Բիթլիս Հյուրանոց|h||||||2j6|1uc|o
+Բոլեռո|mo|||Եղբայրության փողոց 17|0006||1xx|1f6|o
+Գլայդ|ah|||Կալենցի փողոց 16/1|0033||2b0|1gp|o
+Գյումրի|h||||||252|1i5|o
+Գոլդեն Սեքընդս|h|||Նազարբեկյան թաղամաս 15/6|0057||2f3|18p|o
+Գուդ Հոթել|h|3||Սայաթ-Նովայի պողոտա 31|0001||268|1po|o
+Գրին Փալաս|mo|||Մյասնիկյանի պողոտա 57|0025||2ci|1z3|o
+Դուն|mh||||||280|1r8|o
+Երևան|ah|||Տպագրիչների փողոց 5|||25e|1ox|o
+Երևան Փլեյս|h|4|||||24p|1n4|o
+Էդգար|ah||||||25r|1pi|o
+Էդեմ|h||||||2pz|28i|o
+Էմիլ|mh||||||2bc|1mb|o
+Էնվոյ|ah|||Պուշկինի փողոց 54|0002||273|1mf|o
+Էրեբունի հյուրանոց|h|3||Վազգեն Սարգսյանի փողոց 26/4|0010||24t|1n1|o
+Ընտանեկան|h|||Փավստոս Բուզանդի փողոց 49/1|||266|1m6|o
+Թերջյան հյուրանոց|h||||||2fm|12l|o
+Թուֆենկյան|h|||Հանրապետության փողոց 48|0010||24v|1o4|o
+Թրավելերս հոսթել|ah||||||25y|1nx|o
+Իմ տունը|mh||||||1w8|1pk|o
+Լույս Աղբյուր|h||||||2dr|1sd|o
+Կապիտալ|h|||Այգեձորի փողոց 1-ին նրբանցք 53Բ|0019||28v|1iv|o
+Կոնտինենտալ|h|||Երևան-Մեղրի ավտոմայրուղի 1|||1le|1ac|o
+Կորոնա|h||||||2bb|1dd|o
+Կուբ-իկ|ah||||||25a|1pu|o
+Հանրակացարան 1 Երևանի Պետական Բժշկական Համալսարան|ah||||||2bu|1sd|o
+Հյուրանոց|h||||||28k|1nz|o
+Հոբբի|h|||Սարյանի փողոց 30|||26e|1kt|o
+Հոլիդեյ Ինն Էքսպրես Երևան|h|3||Կարեն Դեմիրճյանի փողոց 97/2|0002||26o|1lg|o
+Հոսթել|ah|||Գևորգ Ջահուկյան փողոց 29/1|0025||28h|1rv|o
+Մակաո հյուրանոց|h||||||2ad|278|o
+Մարիոթ Արմենիա|h|5||Պապ Թագավորի փողոց 1|0010||257|1mp|o
+Մետաքսի ճանապարհ|h||||||28y|1ix|o
+Մետրոպոլ|h|3||Մեսրոպ Մաշտոցի պողոտա 2/2|0015||247|1k1|o
+Մր․ Հոսթել|ah|||Փարպեցու փողոց 9|0002||278|1mg|o
+Նարեկ|mh||||||2ex|24u|o
+Նարեկ հյուրանոց|mo|||Ադմիրալ Իսակովի պողոտա 3/1|0082||23i|1hz|o
+Նիգատուն|h||||||22q|1gk|o
+Նուռ|h|||Լենինգրադյան փողոց 23/11|||28l|1av|o
+Շիրակ|h|3|||||251|1lr|o
+Ուան Վեյ|ah|||Թումանյան փողոց 41|0002||27u|1mf|o
+Ումբա|ah|||Նալբանդյան փողոցի նրբանցք 5|0001||25x|1ob|o
+Ույուտ|mo||||||2be|1dd|o
+Պարկ հյուրանոց|h||||||268|1mn|o
+Պրահա|h||||||268|1ot|o
+Պրիմեր|h|||Կարապետ Ուլնեցու փողոց 58|0069||2bm|1sf|o
+Ջի-Հոթել|h||||||1t1|1p2|o
+Ռադիանս 2|ah||||||243|1na|o
+Ռամադա|h||||||25p|1mu|o
+Ռեպուբլիկա|h|4||Պապ Թագավորի փողոց 7/1|0010||25m|1m5|o
+Ռոյալ Պլազա|h|3||Սարյանի փողոց 9|0002||27l|1m0|o
+ՍՎԱ Հյուրանոց|h|||Ռուբինյանց փողոց 33|0035||2cm|1yu|o
+Սանռայս|h||||||2pk|282|o
+Սարյան|h|||Սարյանի փողոց 26/2|||26n|1kt|o
+Սեյրանի մոտ|mh|||Dzoraghbyur 2 23|||27a|2nh|o
+Սիթի Սենթր Հոթել|h||||||25z|1mc|o
+Սոչի Պլազա հյուրատուն|mh|||Եղվարդի խճուղի 136|||2ia|1lp|o
+Սպիտակ Տուն|h||||||1ua|1sl|o
+Սվիթ Սլիփ|ah||||0005||1xs|1m7|o
+Վալե|ah|||Նելսոն Ստեփանյան փողոց|0062||2b4|22n|o
+Վալենսիա|h|||Մյասնիկյանի պողոտա 40|0025||2d4|20j|o
+Վիլլա Դելենդա|mh|||Եզնիկ Կողբացու փողոց 22|||263|1mi|o
+Վոյաժ|mo|||Մեսրոպ Մաշտոցի պողոտա 3/6|0015||25a|1km|o
+Տնաշեն|ah||||||1up|1eu|o
+Տոսկանա|h||||||1xr|1kd|o
+Փարավոն հյուրանոց և զվարճանքի կենտրոն|h||||||2qd|29a|o
+Փողոց51|ah||||0037||2bu|1p5|o
+Օլիմպիա|h|||Բարբյուսի փողոց 64|0028||29j|1er|o
+Օլիվ|h||||||25y|1n0|o
+Ֆլյոր|h||||||24u|1nw|o
+Hôtel (nom non renseigné)|h||11|Հովսեփ Արղության փողոց 8/3|0051||2es|1lj|mo
+Սվիթ Հոմ ափարթմենթս|ap||6|Փավստոս Բուզանդի փողոց 13|0010||261|1mf|mo
+Auberge de jeunesse (nom non renseigné)|ah||5|Կորի փողոց 18|0070||23d|1nw|mo
+Apartment in Yerevan|ap||2|Մկրտիչ Սեդրակյան փողոց 21|0074||1ui|1fd|mo
+Appartement touristique (nom non renseigné)|ap||2|Հակոբ Պարոնյան փողոց 10|0015||25k|1k5|mo
+Apartments Luxe|ap||1|Եզնիկ Կողբացու փողոց 28|0002||268|1mo|mo
+La Casa de Armenie|ap||1|2/5|0022||2hz|23h|mo
+3|ap||||||27t|17g|mo
+Aghayan Apart|ap|||Աղայան փողոց 9/5|0009||27d|1ox|mo
+Alley Residence|ap||||||266|1mr|mo
+Amiryan Cozy Apartment|ap|||Պապ Թագավորի փողոց 8|0002||25s|1m7|mo
+Apartments by NOVVOC|ap||||||26a|1kz|mo
+Appartement touristique (nom non renseigné)|ap||||||2az|25j|mo
+Appartement touristique (nom non renseigné)|ap|||Դերենիկ Դեմիրճյանի փողոց 40/5|||27w|1lg|mo
+Appartement touristique (nom non renseigné)|ap|||Բաշինջաղյան փողոց 171/3|||2c7|1ah|mo
+Appartement touristique (nom non renseigné)|ap|||Քանաքեռ 12-րդ փողոց 1-ին նրբանցք 10|||2hi|1vk|mo
+Appartement touristique (nom non renseigné)|ap|||Կոտովսկու փողոց 23|0050||1zr|1fw|mo
+Appartement touristique (nom non renseigné)|ap|||Նոր Արեշի 15-րդ փողոց 64|||1uc|1os|mo
+Appartement touristique (nom non renseigné)|ap|||Վարդաշենի 8-րդ փողոց 38|||1w4|1vb|mo
+Appartement touristique (nom non renseigné)|ap|||Սարի Թաղի 2-րդ փողոց 22|||1zh|1pq|mo
+Appartement touristique (nom non renseigné)|ap|||Աղասի փողոց 2/5|||2fm|1sy|mo
+Appartement touristique (nom non renseigné)|ap||||||26a|1lv|mo
+Appartement touristique (nom non renseigné)|ap|||Չարենցի փողոց 2-րդ նրբանցք 41|||237|1r3|mo
+Appartement touristique (nom non renseigné)|ap|||Գագարինի փողոց 110|||26g|19y|mo
+Appartement touristique (nom non renseigné)|ap|||Վիլնյուսի փողոց 46|||239|22e|mo
+Appartement touristique (nom non renseigné)|ap|||Նար-Դոսի փողոց 43|||21x|1o5|mo
+Appartement touristique (nom non renseigné)|ap|||Ազատամարտիկների պողոտա 5-րդ նրբանցք 34|||1t8|1q0|mo
+Appartement touristique (nom non renseigné)|ap||||||2dz|1t2|mo
+Appartement touristique (nom non renseigné)|ap|||Նիզամու փողոց 2|||1yg|1go|mo
+Appartement touristique (nom non renseigné)|ap||||||1ze|1o1|mo
+Appartement touristique (nom non renseigné)|ap|||Չարենցի փողոց 1-ին նրբանցք 43|||23v|1r9|mo
+Appartement touristique (nom non renseigné)|ap|||Կալենցի փողոց 4|||2ax|1h6|mo
+Appartement touristique (nom non renseigné)|ap|||Մարշալ Խուդյակովի փողոց 2-րդ նրբանցք 19/1|0060||2fa|23m|mo
+Appartement touristique (nom non renseigné)|ap|||Սարի Թաղի 8-րդ և 9-րդ շարքեր 93/1|||221|1qj|mo
+Appartement touristique (nom non renseigné)|ap|||Նորագյուղ փողոց 9/1|||221|1h6|mo
+Appartement touristique (nom non renseigné)|ap|||Վահե Վահյան փողոց 25|0014||2ct|1rl|mo
+Appartement touristique (nom non renseigné)|ap|||Լուկաշինի փողոց 42|0031||291|174|mo
+Appartement touristique (nom non renseigné)|ap|||Նոր Արեշի 36-րդ փողոց 27|||1un|1s1|mo
+Appartement touristique (nom non renseigné)|ap|||Միհայ Էմինեսկու փողոց 22|||2c5|1y5|mo
+Appartement touristique (nom non renseigné)|ap|||Թումանյան փողոց 28/20|0001||26g|1oj|mo
+Appartement touristique (nom non renseigné)|ap|||Հաղթանակ 7-րդ փողոց 11/1|||26g|z5|mo
+Appartement touristique (nom non renseigné)|ap||||||2ec|1bm|mo
+Appartement touristique (nom non renseigné)|ap||||||26x|1og|mo
+Appartement touristique (nom non renseigné)|ap||||||28l|1l4|mo
+Appartement touristique (nom non renseigné)|ap|||Գեներալ Նվեր Սաֆարյանի փողոց 16/3|||2dl|26x|mo
+Appartement touristique (nom non renseigné)|ap|||Նոր Արեշի 16-րդ փողոց 27|||1ws|1pj|mo
+Appartement touristique (nom non renseigné)|ap||||||27i|1oz|mo
+Appartement touristique (nom non renseigné)|ap|||Քրիստափորի փողոց 114|||21u|1pw|mo
+Appartement touristique (nom non renseigné)|ap|||Թբիլիսյան խճուղի 37|||2lb|222|mo
+Appartement touristique (nom non renseigné)|ap|||Կամարակի փողոց 74/1|0069||2c4|1ug|mo
+Appartement touristique (nom non renseigné)|ap||||||258|130|mo
+Appartement touristique (nom non renseigné)|ap|||Ռոստոմի փողոց 97|||214|1p2|mo
+Appartement touristique (nom non renseigné)|ap||||||21c|1n6|mo
+Appartement touristique (nom non renseigné)|ap|||Վերին Անտառային փողոց 121/7|000900||29p|1na|mo
+Appartement touristique (nom non renseigné)|ap||||||23d|1al|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2e5|1j7|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||23b|1h6|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Մայակ թաղամաս 26|||279|29u|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||255|1lo|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||24e|1n8|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||23n|1kp|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||24w|1mz|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1xp|1n3|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1ut|1mm|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||21o|1pn|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2b3|1oj|mo
+Cascade Hills|ap|||Անտառային փողոց 160/5|0019||2a1|1m1|mo
+Chalet (nom non renseigné)|ch||||||1cx|2c1|mo
+Cozy apartment in Yerevan|ap||||||29d|1g6|mo
+Guest Apartment|ap|||Արտաշիսյան փողոց 1/2|||1zd|1em|mo
+HD Apartments|ap||||||26c|1mt|mo
+Hôtel (nom non renseigné)|h|||Վանի 1915 թվականի հերոսամարտի փողոց 3|0025||26a|1rs|mo
+Hôtel (nom non renseigné)|h||||||2dd|20p|mo
+Hôtel (nom non renseigné)|h||||||29w|2ag|mo
+Hôtel (nom non renseigné)|h||||||29c|27v|mo
+Hôtel (nom non renseigné)|h||||||26u|20z|mo
+Hôtel (nom non renseigné)|h||||||24i|1n2|mo
+Hôtel (nom non renseigné)|h|||Մովսես Խորենացու փողոց 2|||25i|1l9|mo
+Hôtel (nom non renseigné)|h||||||25r|1np|mo
+Hôtel (nom non renseigné)|h||||||2mb|22h|mo
+Hôtel (nom non renseigné)|h||||||30l|2e9|mo
+Hôtel (nom non renseigné)|h|||Այգեձորի փողոց 23|||28v|1jr|mo
+Hôtel (nom non renseigné)|h||||||2ht|24o|mo
+Hôtel (nom non renseigné)|h|||Նորագավիթ 1-ին փողոց 1/11|||1rz|1f1|mo
+Hôtel (nom non renseigné)|h||||||246|1q1|mo
+Hôtel (nom non renseigné)|h|||Փավստոս Բուզանդի փողոց 43|||264|1m9|mo
+Hôtel (nom non renseigné)|h|||Մոլդովական փողոց 27/1|||2dm|23b|mo
+Hôtel (nom non renseigné)|h||||||1zo|1av|mo
+Maison d'hôtes (nom non renseigné)|mh|||Գևորգ Ջահուկյան փողոց 213|0025||25n|1s5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||263|236|mo
+Maison d'hôtes (nom non renseigné)|mh|||Դավիթ Մալյան փողոց 2Ա|0096||2dn|21w|mo
+Maison d'hôtes (nom non renseigné)|mh||||||26k|1nt|mo
+Maison d'hôtes (nom non renseigné)|mh||||||277|1se|mo
+Modern apartments and Tours|ap|||Գրիբոյեդով փողոց 1/1|||2cu|1n3|mo
+Motel (nom non renseigné)|mo||||||2i5|1kn|mo
+Motel (nom non renseigné)|mo||||||1ww|1dv|mo
+Motel (nom non renseigné)|mo||||||23g|1hz|mo
+Motel (nom non renseigné)|mo||||||22r|1nv|mo
+Motel (nom non renseigné)|mo||||||1it|183|mo
+Motel (nom non renseigné)|mo|||Էրեբունու փողոց 20|||1v5|1pp|mo
+Motel (nom non renseigné)|mo||||||21q|1nq|mo
+Motel (nom non renseigné)|mo|||Մյասնիկյանի պողոտա 57|||2ch|1z0|mo
+Nalbandyan Apartment|ap||||||26h|1pf|mo
+Opera View Apartment|ap||||||27a|1mw|mo
+Russo|ap|||Գեներալ Սաֆարյանի փողոց 11/12|||2fz|27t|mo
+Sundukyan 25|ap||||||2bk|1kf|mo
+Ահարոնյան 32|ap|||Ավետիս Ահարոնյանի փողոց 32|||2c1|1ti|mo
+Ապավեն|ap|||Արարատյան փողոց 63|||1u1|19l|mo
+Ավան Հիլզ|ap|||Ծարավ Աղբյուրի փողոց 61/4|||2gi|1yg|mo
+Բնակելի շենք|ap||||||1wh|1a1|mo
+Գյուղապետարան|ap||||||2o2|1to|mo
+Մազմանյան 5/30|ap|||Մազմանյան փողոց 5/30|||2e7|1a8|mo
+Մալխասյանց 1/11|ap|||Մալխասյանց փողոց 1/11|||2ez|1kn|mo
+Մարշալ Խուդյակով|ap|||Մարշալ Խուդյակովի փողոց 127|||2f6|24a|mo
+Մուրացանի 179 տուն|ap|||Մուրացանի փողոց 179|||1um|1nw|mo
+Ներքին Շենգավիթ, 11 փողոց, 1/21 շենք|ap||||||1u9|1ea|mo
+Շաբեր|ap||||||298|26q|mo
+Ուոթերլոկ 27/52|ap|||Ֆուչիկի փողոց 27/52|||2e4|1bn|mo
+Ռուբինյանց 47/1|ap|||Ռուբինյանց փողոց 47/1|0069||2c3|1wf|mo
+Սոնա|ap||||||2jw|280|mo
+Վիլլա Նոր Արաբկիր|ap|||Mamikonyants street 1st lane 1/3|||2e6|1m0|mo
+Տուն|ap||||||2bk|1ld|mo
+Տուն 1/43|ap|||Հաղթանակ 1-ին փողոց 1/43|||25q|11t|mo

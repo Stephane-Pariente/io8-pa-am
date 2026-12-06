@@ -1,0 +1,22 @@
+@am_tatew|39.2|46.1|am|Տաթև
+Vazken's Guest House|mh||7|3-րդ փողոց 8|3218||1e8|13d|o
+B&b|mh||6||||1f2|13u|o
+Tatev 1 Bed and Breakfast|mh||5|17-րդ փողոց 36|3218||1fx|11q|o
+Alina's Bed and Breakfast|mh||4|12-րդ փողոց 13|3218||1fi|12s|o
+Armen's Guest House|mh||3||||1f8|13n|o
+Aida Bed & Breakfast|mh||||||1fc|13i|o
+Ana-Maria Bed and Breakfast|mh|||18-րդ փողոց 18/18|3218||1fq|130|o
+Aspet guesthouse|mh|||18-րդ փողոց 24|3218||1fr|134|o
+Dzorak|h||||||1md|1h0|o
+Gevorgyans Bed & Breakfast|mh||||||1fd|13n|o
+Guest house|mh||||||15c|1rt|o
+Hotel Halidzor|h||||||1n6|1j5|o
+Knarik's B&B|mh||||||16d|1td|o
+Old Tatev Guesthouse|mh||||||1eu|144|o
+Saro’s B&B|mh|||13-րդ փողոց 6|3218||1fp|146|o
+Sveta Bed and Breakfast|mh|||7-րդ փողոց 45|3218||1eo|13n|o
+Tatev Guest House|mh|||7-րդ փողոց 14|3218||1ep|13g|o
+Հարսնաձոր|h||||||1ho|1dl|o
+Ուխտաւորաց Տուն|mh||||||1ei|14g|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1hl|1dm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1f8|13n|mo

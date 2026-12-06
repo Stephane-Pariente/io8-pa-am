@@ -1,0 +1,21 @@
+@am_jermowk|39.7|45.3|am|Ջերմուկ
+"Jermuk Ashkharh" Health Center|h|||Շահումյան փողոց 20|||12z|2vf|o
+Ararat Spa|h|||Շահումյան փողոց 18|3701||12r|2ut|o
+Hotel Verona|h||||||137|2ug|o
+Moselle Armenia SPA|h|||Մյասնիկյանի փողոց 2|||12q|2th|o
+Nairi|h||||||11d|2tv|o
+Olympia Sanatorium|h|||Շահումյան փողոց 16|3701||12g|2ub|o
+Rest House Jermuk|mh||||||11f|2ts|o
+Tigran guest house|ah||||||uz|2tz|o
+Անի|h|||Շահումյան փողոց 26|||13l|2w3|o
+Անուշ|h|||Վարդանյան փողոց 2|3701||11z|2tq|o
+Գլաձոր հոտել անդ սպա|h||||||12u|2wc|o
+Գրանդ Ռեզորթ Ջերմուկ|h|||Շահումյան փողոց 7/5|3701||12o|2ts|o
+Եղնիկ հոտել|h||||||13e|2wz|o
+Լայֆ|h|||Շահումյան փողոց 10/1|3701||121|2tn|o
+Հյուրանոց <<Ֆորտե>>|h|||Շահումյան փողոց 3|3701||11l|2tg|o
+Ցենտրալ հյուրանոց|h|||Շահումյան փողոց 12/3|3701||125|2tn|o
+AAA Jermuk rest house|ap|||Շահումյան փողոց 32/3|||14m|2yv|mo
+Appartement touristique (nom non renseigné)|ap|||Շահումյան փողոց 35|3701||11i|2tk|mo
+Rest home Jermuk|ap||||||11a|2tv|mo
+mer  dache|ch||||||1ja|1fs|mo

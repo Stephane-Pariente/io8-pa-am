@@ -1,0 +1,15 @@
+@am_vayk|39.5|45.3|am|Վայք
+Vayk Hotel & Tourism Information Center|h|3|15||||1gp|1br|o
+Benson Tour B&B|mh||3||||106|23y|o
+"Vardananc Tun"|mh|||Ազատության փողոց 5|3801||1iv|17t|o
+"Ամրոց" Հյուրանոց|h||||||1ii|18x|o
+Թագուհի|h||||||1hb|1v1|o
+Մարիա|h||||||1hd|1bx|o
+Որսկան|h||||||1gd|1p8|o
+Auberge de jeunesse (nom non renseigné)|ah|||Երկրաբանների փողոց 2|3801||1ii|18x|mo
+Hôtel (nom non renseigné)|h||||||1ia|23y|mo
+Hôtel (nom non renseigné)|h||||||1gv|1rq|mo
+Hôtel (nom non renseigné)|h||||||1gg|1c6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1hm|19o|mo
+Motel (nom non renseigné)|mo||||||1i7|15u|mo
+Motel (nom non renseigné)|mo||||||1gu|1nw|mo

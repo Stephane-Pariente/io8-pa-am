@@ -1,0 +1,6 @@
+@am_zovowni|40.1|44.3|am|Զովունի
+Zovy Guest House|mh|||Զովունի 16-րդ փողոց 32/1|2406||14r|1kr|o
+Փարոս|h||||||12z|1lh|o
+Appartement touristique (nom non renseigné)|ap|||Զովունի 38-րդ փողոց 5-4/2|||10y|1k5|mo
+Appartement touristique (nom non renseigné)|ap|||27-րդ փողոց 5|||114|1gj|mo
+Z building|ap||||||123|1gq|mo

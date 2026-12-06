@@ -1,0 +1,11 @@
+@am_garhni|40.0|44.5|am|Գառնի
+Garni HinYard|h||10||||xa|1nv|o
+Shez Yvette Garni|h||7|Գեղարդի Խճուղի 31|2215||ya|1vq|o
+Գառնի տուն|h||6|Մարզպետունի փողոց 8|2215||vw|1s0|o
+Villa Garni|mh||5|Բաղրամյան փողոց 8|2215||vo|1o6|o
+Garni Castle|mh||3||||x3|1rz|o
+Garni Bread House|mh||||||w5|1sn|o
+Hyelandz Eco Village Resort|h||||||16j|15r|o
+New Narine Guest House|mh||||||yo|1wf|o
+Նարինե Հյուրատուն|mh|||Չարենցի փողոց 20|2215||w5|1sx|o
+Վազգեն Հյուրատուն|mh||||||xa|1wp|o

@@ -1,0 +1,4 @@
+@am_yerevan|40.0|44.4|am|Yerevan
+Mia Casa Apartment Yerevan|ap||2|Argishti 13|0015||1ba|su|mo
+Appartement touristique (nom non renseigné)|ap||||||1bu|so|mo
+Home rent|ap||||||1bo|so|mo

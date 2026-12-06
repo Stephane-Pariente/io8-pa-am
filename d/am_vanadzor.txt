@@ -1,0 +1,35 @@
+@am_vanadzor|40.6|44.1|am|Վանաձոր
+"MagHay B&B"|mh|||Ազատամարտիկների փուրակ 21|||1kz|312|o
+Arsego Hostel|ah|||Գարեգին Նժդեհի փողոց 9/2|||1ma|2zo|o
+AuRoom|h||||||1mp|32y|o
+Ayg|mo||||||1wx|2gm|o
+Baron|h||||||1le|334|o
+Down Town|mh||||||1m8|2zm|o
+Dream Home|mh|||Զորավար Անդրանիկի փողոց 11|||1jq|32x|o
+Laguna|h||||||1hg|36j|o
+Lori|mh||||||1nc|2xn|o
+Mashtots B&B|mh|||Mashtots street 30|||1kc|33z|o
+Mounthree|h||||||1qt|3h4|o
+Nairi|h||||||1hn|354|o
+Nane|mh||||||1aa|u4|o
+Noy B&B|mh|||Չապաևի փողոց 3|||1ks|35u|o
+Palermo|h||||||1pt|2rr|o
+Royal Palace|h||||||1lo|2z5|o
+Sayat-Nova|h|||Սայաթ-Նովա փողոց 14|||1im|336|o
+Sky Nest|h|||Սասունցիների փողոց 32/2|||||o
+Van Garden|mh||||||1ir|2zr|o
+Van Resort|h||||||1fx|2z4|o
+Vip|mh||||||17k|2um|o
+YMCA hostel|ah||||||1t3|1cg|o
+Անար|mh||||||1mb|2y7|o
+Արգիշտի հյուրանոց|h||||||1nl|2xy|o
+Գուգարք|h|||Տիգրան Մեծի պողոտա 20/1Ա|2001||1mn|2yq|o
+Գրին հաուս|h|||Բանակի փողոց 8Դ|||1kk|2z8|o
+Լիլի|mh|||4|||1hr|3e7|o
+Կիրովական|h|||Մաշտոցի փողոց 1|||1kw|335|o
+Հերմես|h||||||1mt|31a|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1v5|3lz|mo
+Chalet (nom non renseigné)|ch||||||1w0|3mb|mo
+Chalet (nom non renseigné)|ch||||||1jb|2ya|mo
+Hôtel (nom non renseigné)|h|||Թումանյան փողոց 2Ա|2002||1kx|32e|mo
+Motel (nom non renseigné)|mo||||||1wo|2ku|mo
